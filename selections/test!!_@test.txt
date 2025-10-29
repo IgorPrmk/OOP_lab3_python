@@ -1,0 +1,5 @@
+test!!<@test
+Indoor|test_in|13.0
+Outdoor|test_out1|41.0|-10.0|10.0
+Outdoor|test_out2|51.0|-5.0|10.0
+Total: $105

@@ -1,0 +1,5 @@
+IgorTest
+Outdoor|test2|13|-10|10
+Outdoor|test3|14|-5|15
+Indoor|test|10
+Total: $37
